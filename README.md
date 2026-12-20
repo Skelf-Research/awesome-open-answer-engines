@@ -32,6 +32,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) - Autonomous agent that plans research questions, searches the web or local documents and writes a cited report.
 - [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) - Research assistant that runs iterative searches with local or hosted models and keeps data on your machine.
 - [node-DeepResearch](https://github.com/jina-ai/node-DeepResearch) - Jina AI agent that keeps searching, reading pages and reasoning until it finds an answer or uses up its token budget.
+- [Open Deep Research (smolagents)](https://github.com/huggingface/smolagents/tree/main/examples/open_deep_research) - Hugging Face example of a deep research agent built with smolagents.
 - [STORM](https://github.com/stanford-oval/storm) - Stanford system that researches a topic through simulated conversations and writes a full-length, cited article.
 
 ## Search backends
