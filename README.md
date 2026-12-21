@@ -21,6 +21,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Khoj](https://github.com/khoj-ai/khoj) - Self-hostable personal assistant that answers questions from your documents and the web, with citations (AGPL-3.0).
 - [LLM Answer Engine](https://github.com/developersdigest/llm-answer-engine) - Next.js example of a Perplexity-style answer engine that combines web search results, a language model and follow-up questions.
 - [Morphic](https://github.com/miurla/morphic) - AI search engine with a generative user interface that can run with several model providers and search backends.
+- [Onyx](https://github.com/onyx-dot-app/onyx) - Self-hostable chat and search interface over connected workplace apps and the web, with cited answers. Community Edition is MIT licensed; ee directories use a separate enterprise licence.
 - [Polymathy](https://github.com/Skelf-Research/polymathy) - Rust web service that queries SearxNG, fetches the result pages and returns chunked passages with their sources, as a backend for answer engines (maintained by the list authors).
 - [Scira](https://github.com/zaidmukaddam/scira) - Minimal AI search engine, formerly MiniPerplx, that answers questions with web search and citations (AGPL-3.0).
 - [slorg](https://github.com/Skelf-Research/slorg) - Node.js search tool that extracts entities from a query into a knowledge graph, searches the web and ranks results with a language model (maintained by the list authors).
